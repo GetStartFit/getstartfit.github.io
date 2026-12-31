@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+    <meta name="theme-color" content="#12151b">
+    <meta name="description" content="StartFit: tus rutinas y entrenamientos, sin conexión.">
+    <title>StartFit</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='10' fill='%23ff9152'/%3E%3Ccircle cx='10' cy='10' r='6' fill='%235cc4ff'/%3E%3Ccircle cx='10' cy='10' r='2.3' fill='%2312151b'/%3E%3C/svg%3E">
+    <style>
+      :root { color-scheme: dark; }
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #12151b; color: #fff; font: 18px/1.5 system-ui, sans-serif; }
+      main { max-width: 26rem; padding: 2rem 1.5rem; text-align: center; }
+      h1 { margin: 1rem 0 0.5rem; font-size: 2rem; }
+      .button { display: block; margin: 1.5rem 0; padding: 1.1rem; border-radius: 2rem; background: #ff9152; color: #12151b; font-weight: 700; text-decoration: none; }
+      .button:focus-visible { outline: 3px solid #5cc4ff; outline-offset: 3px; }
+      .note { color: #c3c9d6; font-size: 1rem; }
+      [hidden] { display: none; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <svg viewBox="240 20 600 890" width="121" height="180" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"><path d="M441 213C443 234 456 247 475 258C488 268 503 268 514 253C540 219 570 166 570 122C566 76 526 46 478 46C430 46 396 84 396 134C398 178 388 204 345 256C303 303 288 340 288 392C291 470 344 550 349 620C349 652 336 676 328 697C313 745 314 800 322 866C384 884 446 886 503 874C512 830 514 790 513 737"/><path d="M461 253C446 274 449 288 460 302C494 346 524 400 520 432C514 456 518 474 519 500"/><path d="M345 257C398 252 432 296 460 328C468 338 476 342 485 342"/><path d="M343 460C303 432 292 332 338 297C374 274 432 290 445 345C450 372 445 394 452 416C468 446 473 478 470 512"/><path d="M520 603C523 650 519 696 513 737C450 742 388 728 328 697"/><path d="M343 460C346 467 348 474 350 482C358 530 386 572 420 612C434 628 450 628 470 619C516 602 544 592 572 568C606 540 628 520 660 495"/><path d="M456 528C474 508 508 506 540 495C578 482 604 468 640 440"/></g><circle cx="690" cy="450" r="140.8" fill="#12151b"/><circle cx="690" cy="450" r="128" fill="#ff9152"/><circle cx="690" cy="450" r="76.8" fill="#5cc4ff"/><circle cx="690" cy="450" r="29.44" fill="#12151b"/></svg>
+      <h1>StartFit</h1>
+      <p data-en="Your routines and workouts, offline.">Tus rutinas y entrenamientos, sin conexión.</p>
+    </main>
+    <script>
+      const isSpanish = (navigator.language || 'es').toLowerCase().startsWith('es');
+      if (!isSpanish) {
+        document.documentElement.lang = 'en';
+        for (const element of document.querySelectorAll('[data-en]')) element.textContent = element.dataset.en;
+      }
+    </script>
+  </body>
+</html>

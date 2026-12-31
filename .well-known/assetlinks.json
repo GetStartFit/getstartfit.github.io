@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.startfit.app",
+      "sha256_cert_fingerprints": [
+        "77:4E:F2:6C:98:4C:55:C0:43:DC:C9:27:D6:49:A9:82:B8:CA:24:6F:AC:94:F0:FD:C6:44:C9:B2:63:10:A0:E7"
+      ]
+    }
+  }
+]
